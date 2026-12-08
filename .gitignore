@@ -1,0 +1,4 @@
+*/__pycache__
+.vscode
+ps1/mnist_data
+.DS_Store

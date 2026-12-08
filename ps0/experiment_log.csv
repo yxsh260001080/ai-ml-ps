@@ -1,0 +1,20 @@
+run,notes,learning_rate,batch_size,epochs,optimizer,dropout,l2,base_filters,num_blocks,dense_units,augment,use_lr_schedule,patience,train_acc,val_acc,val_loss,gap,best_epoch,epochs_run,minutes,params
+1,"Baseline, nothing tuned",0.001,64,30,adam,0.25,0.0,32,3,256,False,False,6,0.6668,0.5502,1.4316,0.1166,20,26,1.0,326516
+2,Increaed the epoch count to 40,0.001,64,40,adam,0.25,0.0,32,3,256,False,False,6,0.657,0.5518,1.5213,0.1052,21,27,0.5,326516
+3,Increaed the epoch count to 50,0.001,64,50,adam,0.25,0.0,32,3,256,False,False,6,0.6927,0.597,1.361,0.0957,23,29,0.6,326516
+4,"Increased the learning rate to 0.05, the keeping of epoch count to 50",0.005,64,50,adam,0.25,0.0,32,3,256,False,False,6,0.7505,0.5619,1.6202,0.1886,43,49,0.8,326516
+5,"Increased the learning rate to 0.03, the keeping of epoch count to 50",0.003,64,50,adam,0.25,0.0,32,3,256,False,False,6,0.767,0.5769,1.6202,0.1901,38,44,0.7,326516
+6,"Increasing epoch count to 50 and turning on augmentation (Which turns of random modification during training, this may help with over-fitting)",0.001,64,50,adam,0.25,0.0,32,3,256,True,False,6,0.4621,0.4732,1.6968,-0.0111,12,18,0.4,326516
+7,"Increasing epoch count to 50 and turning on augmentation (Which turns of random modification during training, this may help with over-fitting)",0.001,64,50,adam,0.25,0.0,32,3,256,True,False,6,0.6334,0.5736,1.4103,0.0599,36,42,0.9,326516
+8,"Increasing epoch count to 60 and turning on augmentation (Which turns of random modification during training, this may help with over-fitting)",0.001,64,60,adam,0.25,0.0,32,3,256,True,False,6,0.5105,0.4967,1.6136,0.0138,18,24,0.5,326516
+9,Increasing epoch count to 60,0.001,64,60,adam,0.25,0.0,32,3,256,False,False,6,0.7016,0.5552,1.4883,0.1464,24,30,0.6,326516
+10,Increasing epoch count to 60,0.001,64,60,adam,0.25,0.0,32,3,256,False,False,15,0.7685,0.6054,1.3649,0.1632,32,47,0.8,326516
+11,"Increasing epoch count to 60 and patience to 15, and turn on augmentation",0.001,64,60,adam,0.25,0.0,32,3,256,True,False,15,0.7092,0.5903,1.3512,0.1189,47,60,1.2,326516
+12,"Increasing epoch count to 60 and patience to 15, and increased the num blocks to 4",0.001,64,60,adam,0.25,0.0,32,4,256,False,False,15,0.8767,0.5936,1.6939,0.2831,34,49,1.1,1246068
+13,"Increasing epoch count to 60 and patience to 15, and increased the num blocks to 4",0.001,64,40,adam,0.25,0.0,32,4,256,True,False,15,0.6886,0.592,1.39,0.0966,40,40,1.1,1246068
+14,"Baseline, nothing tuned",0.001,64,30,adam,0.25,0.0,32,3,256,False,False,6,0.7485,0.5903,1.4316,0.1582,29,30,0.6,326516
+15,Increaed the epoch count to 50,0.001,64,50,adam,0.25,0.0,32,3,256,False,False,6,0.67,0.5535,1.4633,0.1165,21,27,0.6,326516
+16,"Increased the learning rate to 0.03, the keeping of epoch count to 50",0.003,64,50,adam,0.25,0.0,32,3,256,False,False,6,0.4951,0.4732,1.7399,0.0219,16,22,0.5,326516
+17,"Increasing epoch count to 60 and patience to 15, and turn on augmentation",0.001,64,60,adam,0.25,0.0,32,3,256,False,False,15,0.7142,0.5786,1.4373,0.1356,26,41,0.7,326516
+18,"Increasing epoch count to 60 and patience to 15, and turn on augmentation",0.001,64,60,adam,0.25,0.0,32,3,256,True,False,15,0.5801,0.5485,1.445,0.0316,26,41,0.9,326516
+19,"Increasing epoch count to 60 and patience to 15, and increased the num blocks to 4",0.001,64,40,adam,0.25,0.0,32,4,256,True,False,15,0.6824,0.5736,1.5471,0.1088,39,40,1.0,1246068
